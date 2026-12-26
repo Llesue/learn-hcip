@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="214" viewBox="0 0 520 214" role="img" aria-labelledby="title desc">
+  <title id="title">MPLS 标签头结构</title>
+  <desc id="desc">4 字节 32 位 MPLS 标签头，从左到右依次为 20 位 Label、3 位 EXP 或 TC、1 位 S 和 8 位 TTL。</desc>
+  <rect x="0" y="0" width="520" height="214" rx="16" fill="#fffdf8" stroke="#e2dacb" stroke-width="1.5"/>
+  <g font-family="'Noto Sans CJK SC','Source Han Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="20" y="40" font-size="28" font-weight="700" fill="#0b4f58">MPLS 标签头</text>
+    <text x="500" y="40" font-size="24" text-anchor="end" fill="#55666c">4 字节 = 32 位</text>
+    <text x="20" y="72" font-size="24" fill="#55666c">高位</text>
+    <text x="500" y="72" font-size="24" text-anchor="end" fill="#55666c">低位</text>
+
+    <rect x="20" y="84" width="244" height="80" rx="10" fill="#0b5563"/>
+    <text x="142" y="134" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">Label</text>
+
+    <rect x="268" y="84" width="100" height="80" rx="10" fill="#a8502c"/>
+    <text x="318" y="132" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">EXP/TC</text>
+
+    <rect x="372" y="84" width="48" height="80" rx="10" fill="#d9a441"/>
+    <text x="396" y="134" font-size="30" font-weight="700" text-anchor="middle" fill="#2b2414">S</text>
+
+    <rect x="424" y="84" width="76" height="80" rx="10" fill="#4f6142"/>
+    <text x="462" y="133" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">TTL</text>
+
+    <text x="142" y="198" font-size="24" text-anchor="middle" fill="#33474c">20 位</text>
+    <text x="318" y="198" font-size="24" text-anchor="middle" fill="#33474c">3 位</text>
+    <text x="396" y="198" font-size="24" text-anchor="middle" fill="#33474c">1 位</text>
+    <text x="462" y="198" font-size="24" text-anchor="middle" fill="#33474c">8 位</text>
+  </g>
+</svg>

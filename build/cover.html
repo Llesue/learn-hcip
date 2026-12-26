@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>封面</title>
+<style>
+  @page { size: 1200px 1800px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 1800px; }
+  body {
+    background: #f6f1e5;
+    color: #1f2a30;
+    font-family: "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+    position: relative;
+    overflow: hidden;
+  }
+  .frame {
+    position: absolute;
+    inset: 58px;
+    border: 2px solid #0e5a63;
+  }
+  .frame-inner {
+    position: absolute;
+    inset: 74px;
+    border: 1px solid #cbbf9f;
+  }
+  .topline {
+    position: absolute;
+    top: 126px;
+    left: 132px;
+    right: 132px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 25px;
+    letter-spacing: 7px;
+    color: #0e5a63;
+    font-weight: 700;
+  }
+  .topline .right { color: #8b6f47; letter-spacing: 4px; font-weight: 500; }
+
+  .main {
+    position: absolute;
+    top: 300px;
+    left: 132px;
+    right: 132px;
+  }
+  .eyebrow {
+    font-size: 30px;
+    letter-spacing: 10px;
+    color: #b85c38;
+    font-weight: 700;
+    margin-bottom: 34px;
+  }
+  .title-en {
+    font-family: "Noto Serif CJK SC", "Source Han Serif SC", serif;
+    font-size: 114px;
+    line-height: 1.05;
+    letter-spacing: 1px;
+    color: #0b4f58;
+    font-weight: 900;
+  }
+  .title-cn {
+    margin-top: 26px;
+    font-family: "Noto Serif CJK SC", "Source Han Serif SC", serif;
+    font-size: 132px;
+    line-height: 1.16;
+    font-weight: 900;
+    color: #1f2a30;
+    letter-spacing: 4px;
+  }
+  .rule {
+    width: 190px;
+    height: 8px;
+    background: #d9a441;
+    margin: 54px 0 32px;
+  }
+  .tagline {
+    font-size: 33px;
+    line-height: 1.7;
+    color: #3b5157;
+    letter-spacing: 3px;
+  }
+
+  .cards {
+    position: absolute;
+    left: 132px;
+    right: 132px;
+    bottom: 340px;
+  }
+  .card {
+    height: 82px;
+    margin-top: 16px;
+    padding: 0 34px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 34px;
+    color: #fff;
+    box-shadow: 0 6px 0 rgba(31, 42, 48, 0.06);
+  }
+  .card .no { width: 42px; font-size: 24px; letter-spacing: 2px; opacity: 0.8; font-weight: 500; }
+  .card .txt { font-size: 31px; font-weight: 700; letter-spacing: 3px; }
+  .c1 { background: #0e5a63; }
+  .c2 { background: #357176; }
+  .c3 { background: #5d6d4e; }
+  .c4 { background: #8b6f47; }
+  .c5 { background: #b85c38; }
+
+  .footer {
+    position: absolute;
+    left: 132px;
+    right: 132px;
+    bottom: 124px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-top: 1px solid #cbbf9f;
+    padding-top: 28px;
+  }
+  .sample {
+    font-size: 29px;
+    font-weight: 700;
+    color: #0b4f58;
+    letter-spacing: 2px;
+  }
+  .sample small {
+    display: block;
+    margin-top: 8px;
+    font-size: 21px;
+    font-weight: 500;
+    color: #6b7a7f;
+    letter-spacing: 2px;
+  }
+  .badge {
+    padding: 12px 24px;
+    border: 2px solid #8b6f47;
+    color: #8b6f47;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    border-radius: 999px;
+  }
+</style>
+</head>
+<body>
+  <div class="frame"></div>
+  <div class="frame-inner"></div>
+
+  <div class="topline">
+    <div>HCIP-DATACOM</div>
+    <div class="right">零基础学习手册</div>
+  </div>
+
+  <div class="main">
+    <div class="eyebrow">30 天 · 从入门到综合实验</div>
+    <div class="title-en">HCIP-Datacom</div>
+    <div class="title-cn">30 天学习手册</div>
+    <div class="rule"></div>
+    <div class="tagline">术语逐个讲 · 历史追到底 · 实验看现象</div>
+  </div>
+
+  <div class="cards">
+    <div class="card c1"><span class="no">01</span><span class="txt">为什么会有它 · 来历与动机</span></div>
+    <div class="card c2"><span class="no">02</span><span class="txt">术语逐个讲 · 全称与人话解释</span></div>
+    <div class="card c3"><span class="no">03</span><span class="txt">核心机制 · 拆小段慢慢讲</span></div>
+    <div class="card c4"><span class="no">04</span><span class="txt">实验与命令 · 参数在做什么</span></div>
+    <div class="card c5"><span class="no">05</span><span class="txt">考点与易错点 · 自测与解析</span></div>
+  </div>
+
+  <div class="footer">
+    <div class="sample">
+      全书 · Day 1–30 · 加餐与附录
+      <small>开源学习手册 · 完整版</small>
+    </div>
+    <div class="badge">完整版</div>
+  </div>
+</body>
+</html>
